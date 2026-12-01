@@ -1,0 +1,241 @@
+﻿tanggal,wilayah,produk,kategori,jumlah,harga_satuan,total
+2025-01-01,Barat,Tas Sekolah,Aksesori,1,125000,125000
+2025-01-01,Timur,Kamus,Buku,10,55000,550000
+2025-01-03,Tengah,Penghapus,Alat Tulis,2,2000,4000
+2025-01-04,Barat,Pensil,Alat Tulis,12,2500,30000
+2025-01-07,Utara,Penghapus,Alat Tulis,10,2000,20000
+2025-01-08,Timur,Kamus,Buku,7,55000,385000
+2025-01-08,Barat,Buku Pelajaran,Buku,4,65000,260000
+2025-01-08,Timur,Pulpen,Alat Tulis,4,3000,12000
+2025-01-09,Utara,Penghapus,Alat Tulis,10,2000,20000
+2025-01-09,Timur,Penggaris,Alat Tulis,10,5000,50000
+2025-01-09,Tengah,Tas Sekolah,Aksesori,6,125000,750000
+2025-01-10,Utara,Pulpen,Alat Tulis,9,3000,27000
+2025-01-12,Tengah,Tas Sekolah,Aksesori,2,125000,250000
+2025-01-13,Utara,Kamus,Buku,2,55000,110000
+2025-01-15,Utara,Buku Tulis,Alat Tulis,12,8000,96000
+2025-01-19,Barat,Kamus,Buku,2,55000,110000
+2025-01-23,Timur,Kamus,Buku,4,55000,220000
+2025-01-23,Tengah,Buku Tulis,Alat Tulis,3,8000,24000
+2025-01-24,Barat,Pulpen,Alat Tulis,1,3000,3000
+2025-01-25,Tengah,Pensil,Alat Tulis,4,2500,10000
+2025-02-03,Barat,Novel,Buku,5,45000,225000
+2025-02-07,Tengah,Buku Pelajaran,Buku,2,65000,130000
+2025-02-08,Tengah,Penghapus,Alat Tulis,1,2000,2000
+2025-02-09,Utara,Kamus,Buku,9,55000,495000
+2025-02-09,Utara,Penggaris,Alat Tulis,3,5000,15000
+2025-02-12,Barat,Penghapus,Alat Tulis,3,2000,6000
+2025-02-13,Barat,Novel,Buku,2,45000,90000
+2025-02-13,Tengah,Buku Tulis,Alat Tulis,6,8000,48000
+2025-02-15,Timur,Novel,Buku,3,45000,135000
+2025-02-21,Barat,Buku Pelajaran,Buku,8,65000,520000
+2025-02-21,Utara,Penggaris,Alat Tulis,7,5000,35000
+2025-02-21,Timur,Pulpen,Alat Tulis,10,3000,30000
+2025-02-21,Utara,Penghapus,Alat Tulis,4,2000,8000
+2025-02-21,Tengah,Tas Sekolah,Aksesori,5,125000,625000
+2025-02-22,Timur,Buku Pelajaran,Buku,12,65000,780000
+2025-02-22,Timur,Penghapus,Alat Tulis,4,2000,8000
+2025-02-22,Barat,Pulpen,Alat Tulis,1,3000,3000
+2025-02-22,Tengah,Kamus,Buku,4,55000,220000
+2025-02-24,Timur,Pensil,Alat Tulis,9,2500,22500
+2025-02-24,Utara,Pensil,Alat Tulis,4,2500,10000
+2025-03-01,Tengah,Pensil,Alat Tulis,8,2500,20000
+2025-03-01,Utara,Penghapus,Alat Tulis,8,2000,16000
+2025-03-03,Barat,Kamus,Buku,8,55000,440000
+2025-03-04,Tengah,Pensil,Alat Tulis,9,2500,22500
+2025-03-05,Barat,Penghapus,Alat Tulis,4,2000,8000
+2025-03-05,Barat,Buku Tulis,Alat Tulis,2,8000,16000
+2025-03-09,Timur,Penggaris,Alat Tulis,9,5000,45000
+2025-03-11,Timur,Buku Pelajaran,Buku,11,65000,715000
+2025-03-12,Utara,Novel,Buku,3,45000,135000
+2025-03-13,Timur,Pulpen,Alat Tulis,7,3000,21000
+2025-03-13,Barat,Tas Sekolah,Aksesori,10,125000,1250000
+2025-03-14,Barat,Pensil,Alat Tulis,11,2500,27500
+2025-03-14,Tengah,Pulpen,Alat Tulis,5,3000,15000
+2025-03-17,Tengah,Buku Pelajaran,Buku,11,65000,715000
+2025-03-18,Timur,Pulpen,Alat Tulis,11,3000,33000
+2025-03-20,Utara,Kamus,Buku,1,55000,55000
+2025-03-22,Timur,Kamus,Buku,1,55000,55000
+2025-03-25,Utara,Pensil,Alat Tulis,9,2500,22500
+2025-03-25,Tengah,Buku Pelajaran,Buku,9,65000,585000
+2025-03-27,Utara,Pulpen,Alat Tulis,6,3000,18000
+2025-04-02,Barat,Buku Pelajaran,Buku,4,65000,260000
+2025-04-03,Utara,Buku Tulis,Alat Tulis,4,8000,32000
+2025-04-03,Barat,Novel,Buku,10,45000,450000
+2025-04-03,Utara,Buku Tulis,Alat Tulis,6,8000,48000
+2025-04-06,Timur,Penggaris,Alat Tulis,9,5000,45000
+2025-04-08,Tengah,Novel,Buku,10,45000,450000
+2025-04-08,Tengah,Penggaris,Alat Tulis,2,5000,10000
+2025-04-09,Utara,Kamus,Buku,4,55000,220000
+2025-04-10,Timur,Novel,Buku,12,45000,540000
+2025-04-11,Tengah,Novel,Buku,2,45000,90000
+2025-04-16,Barat,Pulpen,Alat Tulis,12,3000,36000
+2025-04-17,Tengah,Penghapus,Alat Tulis,8,2000,16000
+2025-04-18,Tengah,Buku Tulis,Alat Tulis,10,8000,80000
+2025-04-18,Timur,Tas Sekolah,Aksesori,4,125000,500000
+2025-04-18,Utara,Penggaris,Alat Tulis,4,5000,20000
+2025-04-20,Timur,Buku Pelajaran,Buku,9,65000,585000
+2025-04-21,Timur,Tas Sekolah,Aksesori,11,125000,1375000
+2025-04-22,Barat,Pensil,Alat Tulis,3,2500,7500
+2025-04-23,Utara,Buku Tulis,Alat Tulis,2,8000,16000
+2025-04-25,Barat,Pulpen,Alat Tulis,9,3000,27000
+2025-05-02,Tengah,Kamus,Buku,2,55000,110000
+2025-05-03,Tengah,Kamus,Buku,1,55000,55000
+2025-05-06,Utara,Tas Sekolah,Aksesori,1,125000,125000
+2025-05-07,Utara,Penggaris,Alat Tulis,8,5000,40000
+2025-05-07,Barat,Penggaris,Alat Tulis,7,5000,35000
+2025-05-08,Timur,Penghapus,Alat Tulis,2,2000,4000
+2025-05-10,Utara,Buku Pelajaran,Buku,8,65000,520000
+2025-05-13,Utara,Tas Sekolah,Aksesori,1,125000,125000
+2025-05-13,Timur,Pulpen,Alat Tulis,1,3000,3000
+2025-05-14,Tengah,Penggaris,Alat Tulis,3,5000,15000
+2025-05-14,Barat,Tas Sekolah,Aksesori,6,125000,750000
+2025-05-14,Utara,Novel,Buku,3,45000,135000
+2025-05-15,Tengah,Pensil,Alat Tulis,5,2500,12500
+2025-05-15,Tengah,Novel,Buku,2,45000,90000
+2025-05-18,Timur,Novel,Buku,4,45000,180000
+2025-05-19,Barat,Pensil,Alat Tulis,12,2500,30000
+2025-05-21,Timur,Buku Tulis,Alat Tulis,11,8000,88000
+2025-05-22,Barat,Pulpen,Alat Tulis,2,3000,6000
+2025-05-24,Timur,Tas Sekolah,Aksesori,8,125000,1000000
+2025-05-26,Barat,Penggaris,Alat Tulis,4,5000,20000
+2025-06-02,Timur,Penghapus,Alat Tulis,1,2000,2000
+2025-06-02,Barat,Buku Pelajaran,Buku,4,65000,260000
+2025-06-03,Tengah,Buku Tulis,Alat Tulis,10,8000,80000
+2025-06-03,Timur,Pulpen,Alat Tulis,3,3000,9000
+2025-06-07,Barat,Penggaris,Alat Tulis,3,5000,15000
+2025-06-08,Timur,Pulpen,Alat Tulis,11,3000,33000
+2025-06-09,Tengah,Kamus,Buku,6,55000,330000
+2025-06-09,Utara,Penghapus,Alat Tulis,4,2000,8000
+2025-06-11,Utara,Buku Pelajaran,Buku,8,65000,520000
+2025-06-15,Utara,Pulpen,Alat Tulis,1,3000,3000
+2025-06-17,Timur,Penggaris,Alat Tulis,9,5000,45000
+2025-06-17,Timur,Pensil,Alat Tulis,1,2500,2500
+2025-06-19,Tengah,Tas Sekolah,Aksesori,2,125000,250000
+2025-06-19,Tengah,Tas Sekolah,Aksesori,11,125000,1375000
+2025-06-20,Tengah,Novel,Buku,10,45000,450000
+2025-06-22,Utara,Tas Sekolah,Aksesori,3,125000,375000
+2025-06-23,Utara,Novel,Buku,11,45000,495000
+2025-06-23,Barat,Kamus,Buku,11,55000,605000
+2025-06-24,Barat,Kamus,Buku,1,55000,55000
+2025-06-24,Barat,Tas Sekolah,Aksesori,12,125000,1500000
+2025-07-02,Utara,Tas Sekolah,Aksesori,5,125000,625000
+2025-07-03,Tengah,Buku Pelajaran,Buku,1,65000,65000
+2025-07-03,Barat,Pensil,Alat Tulis,6,2500,15000
+2025-07-07,Tengah,Buku Pelajaran,Buku,10,65000,650000
+2025-07-09,Tengah,Kamus,Buku,3,55000,165000
+2025-07-09,Timur,Pulpen,Alat Tulis,3,3000,9000
+2025-07-09,Utara,Pensil,Alat Tulis,11,2500,27500
+2025-07-09,Barat,Novel,Buku,9,45000,405000
+2025-07-10,Timur,Kamus,Buku,12,55000,660000
+2025-07-10,Barat,Novel,Buku,6,45000,270000
+2025-07-14,Utara,Kamus,Buku,12,55000,660000
+2025-07-15,Utara,Pensil,Alat Tulis,12,2500,30000
+2025-07-16,Tengah,Buku Pelajaran,Buku,9,65000,585000
+2025-07-18,Barat,Pulpen,Alat Tulis,2,3000,6000
+2025-07-22,Timur,Kamus,Buku,1,55000,55000
+2025-07-22,Timur,Kamus,Buku,5,55000,275000
+2025-07-22,Tengah,Penghapus,Alat Tulis,4,2000,8000
+2025-07-24,Timur,Pulpen,Alat Tulis,2,3000,6000
+2025-07-25,Utara,Buku Tulis,Alat Tulis,6,8000,48000
+2025-07-27,Barat,Pensil,Alat Tulis,8,2500,20000
+2025-08-01,Utara,Novel,Buku,4,45000,180000
+2025-08-01,Tengah,Pensil,Alat Tulis,7,2500,17500
+2025-08-02,Tengah,Pulpen,Alat Tulis,7,3000,21000
+2025-08-04,Barat,Kamus,Buku,1,55000,55000
+2025-08-04,Timur,Novel,Buku,11,45000,495000
+2025-08-05,Barat,Pulpen,Alat Tulis,12,3000,36000
+2025-08-05,Barat,Pensil,Alat Tulis,7,2500,17500
+2025-08-06,Tengah,Novel,Buku,5,45000,225000
+2025-08-06,Timur,Pensil,Alat Tulis,4,2500,10000
+2025-08-07,Utara,Penggaris,Alat Tulis,4,5000,20000
+2025-08-07,Timur,Buku Tulis,Alat Tulis,6,8000,48000
+2025-08-10,Utara,Penggaris,Alat Tulis,6,5000,30000
+2025-08-11,Tengah,Pensil,Alat Tulis,12,2500,30000
+2025-08-11,Utara,Novel,Buku,7,45000,315000
+2025-08-12,Timur,Buku Tulis,Alat Tulis,5,8000,40000
+2025-08-14,Timur,Penghapus,Alat Tulis,9,2000,18000
+2025-08-18,Barat,Penghapus,Alat Tulis,10,2000,20000
+2025-08-24,Tengah,Tas Sekolah,Aksesori,11,125000,1375000
+2025-08-25,Utara,Buku Pelajaran,Buku,2,65000,130000
+2025-08-27,Barat,Kamus,Buku,1,55000,55000
+2025-09-01,Barat,Kamus,Buku,6,55000,330000
+2025-09-02,Timur,Novel,Buku,5,45000,225000
+2025-09-04,Barat,Buku Pelajaran,Buku,1,65000,65000
+2025-09-04,Tengah,Penghapus,Alat Tulis,11,2000,22000
+2025-09-05,Utara,Buku Pelajaran,Buku,9,65000,585000
+2025-09-06,Barat,Pulpen,Alat Tulis,5,3000,15000
+2025-09-10,Tengah,Buku Pelajaran,Buku,9,65000,585000
+2025-09-11,Tengah,Pulpen,Alat Tulis,11,3000,33000
+2025-09-13,Timur,Kamus,Buku,2,55000,110000
+2025-09-13,Utara,Tas Sekolah,Aksesori,6,125000,750000
+2025-09-14,Tengah,Novel,Buku,6,45000,270000
+2025-09-17,Timur,Tas Sekolah,Aksesori,1,125000,125000
+2025-09-19,Utara,Pensil,Alat Tulis,10,2500,25000
+2025-09-20,Timur,Penghapus,Alat Tulis,7,2000,14000
+2025-09-21,Barat,Buku Pelajaran,Buku,6,65000,390000
+2025-09-22,Barat,Kamus,Buku,7,55000,385000
+2025-09-22,Utara,Novel,Buku,7,45000,315000
+2025-09-24,Timur,Tas Sekolah,Aksesori,6,125000,750000
+2025-09-24,Tengah,Kamus,Buku,11,55000,605000
+2025-09-24,Utara,Tas Sekolah,Aksesori,11,125000,1375000
+2025-10-02,Utara,Kamus,Buku,8,55000,440000
+2025-10-03,Timur,Pensil,Alat Tulis,11,2500,27500
+2025-10-05,Tengah,Novel,Buku,4,45000,180000
+2025-10-06,Utara,Tas Sekolah,Aksesori,4,125000,500000
+2025-10-07,Barat,Penggaris,Alat Tulis,11,5000,55000
+2025-10-08,Tengah,Buku Tulis,Alat Tulis,1,8000,8000
+2025-10-10,Barat,Buku Tulis,Alat Tulis,5,8000,40000
+2025-10-10,Timur,Novel,Buku,11,45000,495000
+2025-10-13,Utara,Tas Sekolah,Aksesori,8,125000,1000000
+2025-10-14,Tengah,Pulpen,Alat Tulis,8,3000,24000
+2025-10-15,Barat,Penghapus,Alat Tulis,8,2000,16000
+2025-10-18,Barat,Buku Pelajaran,Buku,7,65000,455000
+2025-10-21,Utara,Novel,Buku,3,45000,135000
+2025-10-22,Timur,Buku Pelajaran,Buku,9,65000,585000
+2025-10-23,Tengah,Novel,Buku,12,45000,540000
+2025-10-25,Utara,Buku Tulis,Alat Tulis,2,8000,16000
+2025-10-25,Tengah,Penggaris,Alat Tulis,10,5000,50000
+2025-10-26,Timur,Kamus,Buku,8,55000,440000
+2025-10-26,Barat,Novel,Buku,7,45000,315000
+2025-10-27,Timur,Penghapus,Alat Tulis,2,2000,4000
+2025-11-02,Utara,Penggaris,Alat Tulis,7,5000,35000
+2025-11-03,Tengah,Penghapus,Alat Tulis,9,2000,18000
+2025-11-04,Barat,Kamus,Buku,4,55000,220000
+2025-11-05,Utara,Tas Sekolah,Aksesori,12,125000,1500000
+2025-11-06,Timur,Kamus,Buku,8,55000,440000
+2025-11-08,Tengah,Pensil,Alat Tulis,3,2500,7500
+2025-11-09,Timur,Penggaris,Alat Tulis,8,5000,40000
+2025-11-09,Timur,Novel,Buku,11,45000,495000
+2025-11-10,Tengah,Pulpen,Alat Tulis,12,3000,36000
+2025-11-11,Tengah,Novel,Buku,5,45000,225000
+2025-11-11,Barat,Kamus,Buku,10,55000,550000
+2025-11-13,Utara,Novel,Buku,7,45000,315000
+2025-11-14,Utara,Novel,Buku,2,45000,90000
+2025-11-15,Tengah,Novel,Buku,5,45000,225000
+2025-11-17,Barat,Penggaris,Alat Tulis,11,5000,55000
+2025-11-18,Utara,Tas Sekolah,Aksesori,6,125000,750000
+2025-11-21,Timur,Kamus,Buku,8,55000,440000
+2025-11-26,Barat,Penggaris,Alat Tulis,3,5000,15000
+2025-11-27,Timur,Kamus,Buku,7,55000,385000
+2025-11-27,Barat,Penggaris,Alat Tulis,10,5000,50000
+2025-12-01,Utara,Pulpen,Alat Tulis,8,3000,24000
+2025-12-01,Timur,Tas Sekolah,Aksesori,8,125000,1000000
+2025-12-06,Timur,Tas Sekolah,Aksesori,12,125000,1500000
+2025-12-07,Tengah,Tas Sekolah,Aksesori,6,125000,750000
+2025-12-08,Barat,Kamus,Buku,10,55000,550000
+2025-12-09,Tengah,Pensil,Alat Tulis,1,2500,2500
+2025-12-09,Timur,Penggaris,Alat Tulis,4,5000,20000
+2025-12-11,Utara,Penggaris,Alat Tulis,6,5000,30000
+2025-12-12,Barat,Penggaris,Alat Tulis,1,5000,5000
+2025-12-12,Utara,Kamus,Buku,1,55000,55000
+2025-12-13,Tengah,Kamus,Buku,1,55000,55000
+2025-12-13,Barat,Buku Tulis,Alat Tulis,10,8000,80000
+2025-12-15,Tengah,Tas Sekolah,Aksesori,3,125000,375000
+2025-12-20,Timur,Penggaris,Alat Tulis,3,5000,15000
+2025-12-21,Tengah,Buku Tulis,Alat Tulis,2,8000,16000
+2025-12-22,Timur,Tas Sekolah,Aksesori,6,125000,750000
+2025-12-24,Barat,Tas Sekolah,Aksesori,9,125000,1125000
+2025-12-25,Utara,Tas Sekolah,Aksesori,5,125000,625000
+2025-12-27,Barat,Buku Pelajaran,Buku,7,65000,455000
+2025-12-27,Utara,Tas Sekolah,Aksesori,5,125000,625000
