@@ -1,10 +1,9 @@
-[server] 
+[server]
 port = 8501
-headless = false  
+headless = true
 
-[browser] 
-gatherUsageStats = false 
-
+[browser]
+gatherUsageStats = false
 
 [theme]
 base = "dark"
@@ -12,3 +11,4 @@ primaryColor = "#FF4B4B"
 backgroundColor = "#0E1117"
 secondaryBackgroundColor = "#262730"
 textColor = "#FAFAFA"
+
